@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shifa – Clinic & Hospital Admin Dashboard Template (Tailwind CSS, LTR/RTL, Light/Dark)">
+  <title>Page not found | Shifa Clinic Admin</title>
+  <meta name="claude:search" content="Shifa is a clinic and hospital admin dashboard template with appointments, patients, doctors, pharmacy, billing and messages. It switches between English and Arabic (right-to-left) and between light and dark themes. Teal medical design built with Tailwind CSS.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    /* Apply saved theme + language before first paint (prevents flashing) */
+    (function () {
+      var t = null, l = "en";
+      try { t = localStorage.getItem("shifa-theme"); l = localStorage.getItem("shifa-lang") || "en"; } catch (e) {}
+      if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.classList.add("dark");
+      document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/app.css">
+
+</head>
+<body data-title-key="err.title" class="">
+<div class="relative flex min-h-screen flex-col items-center justify-center p-6 text-center">
+    <div class="absolute end-4 top-4 flex gap-1">
+          <button class="btn-icon gap-1 px-2 w-auto text-sm font-semibold" data-lang-toggle aria-label="Switch language"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg><span data-lang-label>عربي</span></button>
+          <button class="btn-icon" data-theme-toggle aria-label="Toggle dark mode"><span class="dark:hidden"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span><span class="hidden dark:inline"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span></button>
+        </div>
+
+    <p class="bg-gradient-to-br from-primary-500 to-sky-500 bg-clip-text text-8xl font-extrabold text-transparent sm:text-9xl">404</p>
+    <h1 class="mt-4 text-2xl font-bold" data-i18n="err.title">Page not found</h1>
+    <p class="mt-2 max-w-sm text-slate-500" data-i18n="err.text">The page you are looking for may have been moved or no longer exists.</p>
+    <a href="index.html" class="btn-primary mt-8"><span class="flip-rtl"><svg class="size-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></span><span data-i18n="err.home">Back to dashboard</span></a>
+  </div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>

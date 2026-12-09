@@ -1,0 +1,13 @@
+<!--
+key: 404
+title: Page not found
+titleKey: err.title
+layout: auth
+-->
+  <div class="relative flex min-h-screen flex-col items-center justify-center p-6 text-center">
+    {{> auth-tools}}
+    <p class="bg-gradient-to-br from-primary-500 to-sky-500 bg-clip-text text-8xl font-extrabold text-transparent sm:text-9xl">404</p>
+    <h1 class="mt-4 text-2xl font-bold" data-i18n="err.title">Page not found</h1>
+    <p class="mt-2 max-w-sm text-slate-500" data-i18n="err.text">The page you are looking for may have been moved or no longer exists.</p>
+    <a href="index.html" class="btn-primary mt-8"><span class="flip-rtl">{{icon:chevronLeft|size-4}}</span><span data-i18n="err.home">Back to dashboard</span></a>
+  </div>

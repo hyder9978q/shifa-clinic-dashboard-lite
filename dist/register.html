@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shifa – Clinic & Hospital Admin Dashboard Template (Tailwind CSS, LTR/RTL, Light/Dark)">
+  <title>Create account | Shifa Clinic Admin</title>
+  <meta name="claude:search" content="Shifa is a clinic and hospital admin dashboard template with appointments, patients, doctors, pharmacy, billing and messages. It switches between English and Arabic (right-to-left) and between light and dark themes. Teal medical design built with Tailwind CSS.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    /* Apply saved theme + language before first paint (prevents flashing) */
+    (function () {
+      var t = null, l = "en";
+      try { t = localStorage.getItem("shifa-theme"); l = localStorage.getItem("shifa-lang") || "en"; } catch (e) {}
+      if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.classList.add("dark");
+      document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/app.css">
+
+</head>
+<body data-title-key="auth.signup" class="">
+<div class="grid min-h-screen lg:grid-cols-2">
+    <div class="relative hidden overflow-hidden bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 p-12 text-white lg:flex lg:flex-col lg:justify-between">
+      <div class="absolute -end-24 -top-24 size-96 rounded-full bg-white/10"></div>
+      <div class="absolute -start-16 bottom-10 size-72 rounded-full bg-white/5"></div>
+      <a href="index.html" class="relative flex items-center gap-2.5"><span class="flex size-10 items-center justify-center rounded-xl bg-white/15"><svg class="size-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-4.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 6.5-8 11-8 11Z"/><path d="M12 9v5M9.5 11.5h5"/></svg></span><span class="text-xl font-bold" data-i18n="brand">Shifa</span></a>
+      <div class="relative">
+        <p class="text-3xl leading-snug font-bold" data-i18n="auth.quote">Everything your clinic needs, in one calm dashboard.</p>
+        <p class="mt-4 max-w-md text-primary-100" data-i18n="auth.quoteSub">Appointments, patients, billing and pharmacy — in English and Arabic, light and dark.</p>
+        <div class="mt-8 flex items-center gap-4">
+          <div class="flex -space-x-3 rtl:space-x-reverse"><span class="avatar size-10 border-2 border-primary-700 bg-emerald-200 text-xs text-emerald-800">OK</span><span class="avatar size-10 border-2 border-primary-700 bg-sky-200 text-xs text-sky-800">LN</span><span class="avatar size-10 border-2 border-primary-700 bg-amber-200 text-xs text-amber-800">YH</span></div>
+          <p class="text-sm text-primary-100" data-i18n="auth.trust">Trusted by 1,200+ doctors</p>
+        </div>
+      </div>
+      <p class="relative text-sm text-primary-200">© <span data-year>2026</span> Shifa</p>
+    </div>
+
+    <div class="relative flex items-center justify-center p-6 sm:p-12">
+      <div class="absolute end-4 top-4 flex gap-1">
+          <button class="btn-icon gap-1 px-2 w-auto text-sm font-semibold" data-lang-toggle aria-label="Switch language"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg><span data-lang-label>عربي</span></button>
+          <button class="btn-icon" data-theme-toggle aria-label="Toggle dark mode"><span class="dark:hidden"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span><span class="hidden dark:inline"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span></button>
+        </div>
+
+      <form class="w-full max-w-sm" data-demo-form="toast.welcome" data-redirect="index.html">
+        <div class="lg:hidden"><a href="index.html" class="flex items-center gap-2.5">
+        <span class="flex size-9 items-center justify-center rounded-xl bg-primary-600 text-white shadow-sm shadow-primary-600/30"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-4.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 6.5-8 11-8 11Z"/><path d="M12 9v5M9.5 11.5h5"/></svg></span>
+        <span class="text-lg font-bold text-slate-900 dark:text-white"><span data-i18n="brand">Shifa</span><span class="text-primary-600">.</span></span>
+      </a>
+</div>
+        <h1 class="mt-8 text-2xl font-bold lg:mt-0" data-i18n="auth.create">Create your clinic account</h1>
+        <p class="mt-1 text-sm text-slate-500" data-i18n="auth.createSub">Start managing patients in minutes.</p>
+        <div class="mt-8 space-y-4">
+          <div><label class="form-label" for="r-name" data-i18n="form.fullName">Full name</label><input id="r-name" class="form-input" required autocomplete="name"></div>
+          <div><label class="form-label" for="r-clinic" data-i18n="set.clinicName">Clinic name</label><input id="r-clinic" class="form-input" required></div>
+          <div><label class="form-label" for="r-email" data-i18n="form.email">Email</label><input id="r-email" type="email" class="form-input" dir="ltr" required autocomplete="email"></div>
+          <div><label class="form-label" for="r-pw" data-i18n="auth.password">Password</label><input id="r-pw" type="password" class="form-input" required minlength="8" autocomplete="new-password"></div>
+          <label class="flex items-start gap-2 text-sm"><input type="checkbox" class="mt-0.5 size-4 rounded border-slate-300 accent-primary-600" required><span data-i18n="auth.terms">I agree to the Terms of Service and Privacy Policy</span></label>
+          <button class="btn-primary w-full py-3" data-i18n="auth.signup">Create account</button>
+        </div>
+        <p class="mt-6 text-center text-sm text-slate-500"><span data-i18n="auth.haveAccount">Already have an account?</span> <a href="login.html" class="font-medium text-primary-600 hover:underline" data-i18n="auth.signin">Sign in</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>

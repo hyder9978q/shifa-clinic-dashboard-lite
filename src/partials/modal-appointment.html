@@ -1,0 +1,15 @@
+<div id="modal-appointment" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm" data-modal role="dialog" aria-modal="true" aria-labelledby="modal-appointment-title">
+          <form class="card w-full max-w-lg shadow-2xl" data-demo-form="toast.booked">
+            <div class="card-header"><h2 id="modal-appointment-title" class="card-title" data-i18n="appt.new">New appointment</h2><button type="button" class="btn-icon size-8" data-modal-close aria-label="Close">{{icon:x|size-4}}</button></div>
+            <div class="card-body grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="sm:col-span-2"><label class="form-label" for="ap-patient" data-i18n="th.patient">Patient</label><select id="ap-patient" class="form-input" data-render="patient-options" required></select></div>
+              <div class="sm:col-span-2"><label class="form-label" for="ap-doctor" data-i18n="th.doctor">Doctor</label><select id="ap-doctor" class="form-input" data-render="doctor-options" required></select></div>
+              <div><label class="form-label" for="ap-date" data-i18n="th.date">Date</label><input id="ap-date" type="date" class="form-input" value="2026-12-09" required></div>
+              <div><label class="form-label" for="ap-time" data-i18n="th.time">Time</label><input id="ap-time" type="time" class="form-input" value="10:30" required></div>
+              <div class="sm:col-span-2"><label class="form-label" for="ap-type" data-i18n="th.type">Visit type</label>
+                <select id="ap-type" class="form-input"><option data-i18n="type.checkup">Check-up</option><option data-i18n="type.followup">Follow-up</option><option data-i18n="type.procedure">Procedure</option><option data-i18n="type.online">Online consultation</option></select></div>
+              <div class="sm:col-span-2"><label class="form-label" for="ap-notes" data-i18n="form.notes">Notes</label><textarea id="ap-notes" rows="3" class="form-input" data-i18n-placeholder="form.notesPh" placeholder="Reason for visit, symptoms…"></textarea></div>
+            </div>
+            <div class="flex justify-end gap-2 border-t border-slate-100 px-5 py-4 dark:border-slate-800"><button type="button" class="btn-light" data-modal-close data-i18n="action.cancel">Cancel</button><button class="btn-primary" data-i18n="appt.book">Book appointment</button></div>
+          </form>
+        </div>

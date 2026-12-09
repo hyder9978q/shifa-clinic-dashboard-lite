@@ -1,0 +1,24 @@
+<!--
+key: login
+title: Sign in
+titleKey: auth.signin
+layout: auth
+-->
+  <div class="grid min-h-screen lg:grid-cols-2">
+    {{> auth-aside}}
+    <div class="relative flex items-center justify-center p-6 sm:p-12">
+      {{> auth-tools}}
+      <form class="w-full max-w-sm" data-demo-form="toast.welcome" data-redirect="index.html">
+        <div class="lg:hidden">{{> brand}}</div>
+        <h1 class="mt-8 text-2xl font-bold lg:mt-0" data-i18n="auth.welcome">Welcome back</h1>
+        <p class="mt-1 text-sm text-slate-500" data-i18n="auth.signinSub">Sign in to manage your clinic.</p>
+        <div class="mt-8 space-y-4">
+          <div><label class="form-label" for="email" data-i18n="form.email">Email</label><input id="email" type="email" class="form-input" value="rana@shifa.example" dir="ltr" required autocomplete="email"></div>
+          <div><div class="flex justify-between"><label class="form-label" for="password" data-i18n="auth.password">Password</label><a href="forgot-password.html" class="text-sm font-medium text-primary-600 hover:underline" data-i18n="auth.forgot">Forgot password?</a></div><input id="password" type="password" class="form-input" value="password" required autocomplete="current-password"></div>
+          <label class="flex items-center gap-2 text-sm"><input type="checkbox" class="size-4 rounded border-slate-300 accent-primary-600" checked><span data-i18n="auth.remember">Remember me</span></label>
+          <button class="btn-primary w-full py-3" data-i18n="auth.signin">Sign in</button>
+        </div>
+        <p class="mt-6 text-center text-sm text-slate-500"><span data-i18n="auth.noAccount">Don't have an account?</span> <a href="register.html" class="font-medium text-primary-600 hover:underline" data-i18n="auth.signupLink">Create one</a></p>
+      </form>
+    </div>
+  </div>

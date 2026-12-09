@@ -1,0 +1,26 @@
+<!--
+key: register
+title: Create account
+titleKey: auth.signup
+layout: auth
+-->
+  <div class="grid min-h-screen lg:grid-cols-2">
+    {{> auth-aside}}
+    <div class="relative flex items-center justify-center p-6 sm:p-12">
+      {{> auth-tools}}
+      <form class="w-full max-w-sm" data-demo-form="toast.welcome" data-redirect="index.html">
+        <div class="lg:hidden">{{> brand}}</div>
+        <h1 class="mt-8 text-2xl font-bold lg:mt-0" data-i18n="auth.create">Create your clinic account</h1>
+        <p class="mt-1 text-sm text-slate-500" data-i18n="auth.createSub">Start managing patients in minutes.</p>
+        <div class="mt-8 space-y-4">
+          <div><label class="form-label" for="r-name" data-i18n="form.fullName">Full name</label><input id="r-name" class="form-input" required autocomplete="name"></div>
+          <div><label class="form-label" for="r-clinic" data-i18n="set.clinicName">Clinic name</label><input id="r-clinic" class="form-input" required></div>
+          <div><label class="form-label" for="r-email" data-i18n="form.email">Email</label><input id="r-email" type="email" class="form-input" dir="ltr" required autocomplete="email"></div>
+          <div><label class="form-label" for="r-pw" data-i18n="auth.password">Password</label><input id="r-pw" type="password" class="form-input" required minlength="8" autocomplete="new-password"></div>
+          <label class="flex items-start gap-2 text-sm"><input type="checkbox" class="mt-0.5 size-4 rounded border-slate-300 accent-primary-600" required><span data-i18n="auth.terms">I agree to the Terms of Service and Privacy Policy</span></label>
+          <button class="btn-primary w-full py-3" data-i18n="auth.signup">Create account</button>
+        </div>
+        <p class="mt-6 text-center text-sm text-slate-500"><span data-i18n="auth.haveAccount">Already have an account?</span> <a href="login.html" class="font-medium text-primary-600 hover:underline" data-i18n="auth.signin">Sign in</a></p>
+      </form>
+    </div>
+  </div>

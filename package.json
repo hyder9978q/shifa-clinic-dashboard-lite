@@ -1,0 +1,30 @@
+{
+  "name": "shifa-clinic-dashboard-lite",
+  "version": "1.0.0",
+  "description": "Free Tailwind CSS 4 clinic & hospital admin dashboard template - English + Arabic RTL, light/dark mode",
+  "scripts": {
+    "build": "node build.mjs && tailwindcss -i src/css/app.css -o dist/assets/css/app.css --minify",
+    "dev": "node build.mjs && tailwindcss -i src/css/app.css -o dist/assets/css/app.css --watch"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.3"
+  },
+  "keywords": [
+    "tailwind",
+    "tailwindcss",
+    "admin-dashboard",
+    "dashboard-template",
+    "clinic",
+    "hospital",
+    "medical",
+    "rtl",
+    "arabic",
+    "dark-mode",
+    "html-template"
+  ]
+}

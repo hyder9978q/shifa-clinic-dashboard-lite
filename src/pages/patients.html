@@ -1,0 +1,49 @@
+<!--
+key: patients
+title: Patients
+titleKey: nav.patients
+scripts: data.js, render.js
+-->
+        <div class="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div>
+            <h1 class="text-2xl font-bold" data-i18n="nav.patients">Patients</h1>
+            <nav class="mt-1 flex items-center gap-1 text-sm text-slate-500" aria-label="Breadcrumb"><a href="index.html" class="hover:text-primary-600" data-i18n="nav.dashboard">Dashboard</a><span class="flip-rtl">{{icon:chevronRight|size-4}}</span><span data-i18n="nav.patients">Patients</span></nav>
+          </div>
+          <div class="flex gap-2">
+            <button class="btn-light">{{icon:download|size-4}}<span data-i18n="action.export">Export</span></button>
+            <button class="btn-primary" data-modal-open="modal-patient">{{icon:plus|size-4}}<span data-i18n="patient.add">Add patient</span></button>
+          </div>
+        </div>
+
+        <div class="card overflow-hidden">
+          <div class="flex flex-col gap-3 border-b border-slate-100 p-4 sm:flex-row sm:items-center dark:border-slate-800">
+            <div class="relative flex-1"><span class="pointer-events-none absolute inset-y-0 start-3 flex items-center text-slate-400">{{icon:search|size-4}}</span><input type="search" class="form-input ps-10" data-table-search="#patients" data-i18n-placeholder="patient.search" placeholder="Search by name, ID or phone…"></div>
+            <select class="form-input sm:w-48" aria-label="Status"><option data-i18n="filter.allStatus">All statuses</option><option data-i18n="status.active">Active</option><option data-i18n="status.followup">Follow-up</option><option data-i18n="status.admitted">Admitted</option><option data-i18n="status.discharged">Discharged</option></select>
+          </div>
+          <div class="scrollbar-thin relative overflow-x-auto">
+            <table class="table" id="patients">
+              <thead><tr><th data-i18n="th.patient">Patient</th><th data-i18n="th.ageGender">Age · Gender</th><th data-i18n="th.phone">Phone</th><th data-i18n="th.blood">Blood</th><th data-i18n="th.condition">Condition</th><th data-i18n="th.doctor">Doctor</th><th data-i18n="th.lastVisit">Last visit</th><th data-i18n="th.status">Status</th><th class="text-end"><span class="sr-only" data-i18n="th.actions">Actions</span></th></tr></thead>
+              <tbody data-render="patients-table"></tbody>
+            </table>
+          </div>
+          {{> pagination}}
+        </div>
+
+        <div id="modal-patient" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm" data-modal role="dialog" aria-modal="true" aria-labelledby="modal-patient-title">
+          <form class="card w-full max-w-2xl shadow-2xl" data-demo-form="toast.patientAdded">
+            <div class="card-header"><h2 id="modal-patient-title" class="card-title" data-i18n="patient.add">Add patient</h2><button type="button" class="btn-icon size-8" data-modal-close aria-label="Close">{{icon:x|size-4}}</button></div>
+            <div class="card-body grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div><label class="form-label" for="pt-first" data-i18n="form.firstName">First name</label><input id="pt-first" class="form-input" required></div>
+              <div><label class="form-label" for="pt-last" data-i18n="form.lastName">Last name</label><input id="pt-last" class="form-input" required></div>
+              <div><label class="form-label" for="pt-dob" data-i18n="form.dob">Date of birth</label><input id="pt-dob" type="date" class="form-input"></div>
+              <div><label class="form-label" for="pt-gender" data-i18n="form.gender">Gender</label><select id="pt-gender" class="form-input"><option data-i18n="gender.f">Female</option><option data-i18n="gender.m">Male</option></select></div>
+              <div><label class="form-label" for="pt-phone" data-i18n="th.phone">Phone</label><input id="pt-phone" type="tel" class="form-input" dir="ltr"></div>
+              <div><label class="form-label" for="pt-email" data-i18n="form.email">Email</label><input id="pt-email" type="email" class="form-input" dir="ltr"></div>
+              <div><label class="form-label" for="pt-blood" data-i18n="th.blood">Blood</label><select id="pt-blood" class="form-input"><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></div>
+              <div><label class="form-label" for="pt-doc" data-i18n="th.doctor">Doctor</label><select id="pt-doc" class="form-input" data-render="doctor-options"></select></div>
+              <div class="sm:col-span-2"><label class="form-label" for="pt-notes" data-i18n="form.history">Medical history</label><textarea id="pt-notes" rows="3" class="form-input" data-i18n-placeholder="form.historyPh" placeholder="Allergies, chronic conditions, current medication…"></textarea></div>
+            </div>
+            <div class="flex justify-end gap-2 border-t border-slate-100 px-5 py-4 dark:border-slate-800"><button type="button" class="btn-light" data-modal-close data-i18n="action.cancel">Cancel</button><button class="btn-primary" data-i18n="patient.save">Save patient</button></div>
+          </form>
+        </div>
+        {{> modal-edit}}

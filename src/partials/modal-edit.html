@@ -1,0 +1,10 @@
+<div id="modal-edit" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm" data-modal role="dialog" aria-modal="true" aria-labelledby="modal-edit-title">
+          <form class="card w-full max-w-md shadow-2xl" data-demo-form="toast.saved">
+            <div class="card-header"><h2 id="modal-edit-title" class="card-title" data-i18n="action.edit">Edit</h2><button type="button" class="btn-icon size-8" data-modal-close aria-label="Close">{{icon:x|size-4}}</button></div>
+            <div class="card-body space-y-4">
+              <div><label class="form-label" for="ed-status" data-i18n="th.status">Status</label><select id="ed-status" class="form-input"><option data-i18n="status.confirmed">Confirmed</option><option data-i18n="status.pending">Pending</option><option data-i18n="status.completed">Completed</option><option data-i18n="status.cancelled">Cancelled</option></select></div>
+              <div><label class="form-label" for="ed-notes" data-i18n="form.notes">Notes</label><textarea id="ed-notes" rows="3" class="form-input"></textarea></div>
+            </div>
+            <div class="flex justify-end gap-2 border-t border-slate-100 px-5 py-4 dark:border-slate-800"><button type="button" class="btn-light" data-modal-close data-i18n="action.cancel">Cancel</button><button class="btn-primary" data-i18n="action.save">Save changes</button></div>
+          </form>
+        </div>
